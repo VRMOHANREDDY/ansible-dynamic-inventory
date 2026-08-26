@@ -11,6 +11,6 @@ filters:
   tag:Name: frontend
   instance-state-name: running
 keyed_groups:
-  - key: tafs.Name
+  - key: tags.Name
     separator: ''
 
